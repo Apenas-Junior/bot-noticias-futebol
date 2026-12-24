@@ -4,7 +4,7 @@ import requests
 from bs4 import BeautifulSoup
 
 WEBHOOK = os.environ["WEBHOOK"]
-CANAIS = ["NOME_DO_CANAL"]  # sem @ e sem https://t.me/
+CANAIS = ["FutebolBrasileirao77"]  # sem @ e sem https://t.me/
 ESTADO = "enviados.json"
 LIMITE = 10 * 1024 * 1024  # limite de upload do Discord sem boost
 PRIMEIRA_VEZ = 5           # posts por canal na estreia
